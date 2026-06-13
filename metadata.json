@@ -1,0 +1,6 @@
+{
+  "name": "IronFocus",
+  "description": "A deep focus timer that uses task locking and pin mode to keep you focused.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
